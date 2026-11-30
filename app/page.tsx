@@ -74,10 +74,9 @@ export default function HomePage() {
       <section className="promo-banner">
         <div className="promo-glow"></div>
         <div className="promo-content">
-          <span className="promo-kicker">VANTAGENS PARA VOCÊ</span>
-          <h2>CLIENTE VLT<br/>ECONOMIZA MAIS!</h2>
-          <p>Mais benefícios para aproveitar<br/>o melhor da sua conexão.</p>
-          <button onClick={() => setShowBanner(true)}>Saber mais <ArrowRight size={17}/></button>
+          <h2>CLIENTE VALENET<br/>ECONOMIZA MAIS!</h2>
+          <p>Tenha <strong>20% de desconto</strong> na conta<br/>de luz. Sem obra. Sem instalação.<br/><b>Tudo 100% digital.</b></p>
+          <button onClick={() => setShowBanner(true)}>Saber mais</button>
         </div>
         <div className="family-art" aria-hidden="true"><div className="plant-shape"></div><div className="sofa"></div><div className="family-person one"></div><div className="family-person two"></div><div className="family-child"></div></div>
         <span className="wifi-deco"><Wifi size={39}/></span>
